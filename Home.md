@@ -9,40 +9,8 @@ Welcome to the aa-AirBnB-project wiki!
 [Database Schema Image with Relationship](https://github.com/jakeye25/aa-AirBnB-backend-project/wiki/Database-Schema-Image-with-Relationships)
 
 **Pseudocode of your Redux State Shape:**
+[Redux Store](https://github.com/jakeye25/FairBnB-project/wiki/Redux-State-Shape)
 
-<!-- store = {
-    session: {},
-    spots: {
-        ...normalizedData, optionalOrderedList: []
-        },
-    reviewsForOneSpot: {
-        ...normalizedData, optionalOrderedList: []
-        },
-    bookings: {
-        ...normalizedData, optionalOrderedList: []
-        },
-    images: {
-        ...normalizedData, optionalOrderedList: []
-        }
-} -->
-```js
-store = {
-    session: {},
-    spots: {
-        spotId: {
-            spotData,
-            reviews:{
-                reviewId: {
-                        reviewData,
-                        user: {userData for who reviewed}
-                    }
-            },
-            images: {normalizedImageData}
-        },
-        optionalOrderedList: []
-    }
-}
-```
 **Features List:**
 
 [CRUD List](https://github.com/jakeye25/aa-AirBnB-backend-project/wiki/Features-List)
