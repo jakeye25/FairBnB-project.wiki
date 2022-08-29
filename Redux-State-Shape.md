@@ -1,18 +1,28 @@
-  
-   store = {
-    
-              session: {
-       },
-               spots: {
-               spotId: {
-                       spotData,
-
-        },
-       
+store = {
+    session: {
+         
     },
-                reviews:{
-                reviewId: {
-                        reviewData,
-        },
+    spots: {
+       spotId: {
+           id,
+           ownerId,
+           address,
+           city,
+           lat,
+           lng,
+           name,
+           description,
+           price,
+           previewImage,
+        }
     },
+    Reviews: {
+        Id: {
+            id,
+            userId,
+            spotId,
+            review,
+            stars
+        }
+    }
 }
