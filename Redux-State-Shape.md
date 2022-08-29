@@ -1,8 +1,10 @@
 store = {
-    session: {},
-    spots: {
-        spotId: {
-            spotData,
+    
+              session: {
+       },
+               spots: {
+               spotId: {
+                       spotData,
 
         },
        
