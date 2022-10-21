@@ -1,35 +1,21 @@
-``` 
   store = {
     session: {
-         User: {
-        firstName, 
-        lastName,
-        email,
-        username, 
-        password
-      }
-
+         
     },
-    products:{
-     allproducts:[{products}]
-
-     productId :{
-        productData, 
-        Images:[],
-        Reviews [{
-             id , 
-             review, 
-             stars, 
-             productId, 
-             reviewImg, 
-             userId, 
-             createdAt, 
-             updatedAt
-       }]
-
-    }
-}
-,
+    spots: {
+       spotId: {
+           id,
+           ownerId,
+           address,
+           city,
+           lat,
+           lng,
+           name,
+           description,
+           price,
+           previewImage,
+        }
+    },
     Reviews: {
         Id: {
             id,
@@ -39,31 +25,4 @@
             stars
         }
     }
-
-   cart:{
-     cartId:{
-    
-     id ,
-     userId,
-     productId, 
-     quantity
-
-    }
-
-   }
- search: {
-    productId:{
-              id,
-              name, 
-              description, 
-              price, 
-              userId, 
-              category, 
-              highlight, 
-              createdAt, 
-              updateAt
-  }
-		
-}  
 }
-```
